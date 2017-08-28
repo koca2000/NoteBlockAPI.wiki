@@ -1,4 +1,3 @@
-# How to use
 ## Install as dependency
 Add this to your maven pom:
 
