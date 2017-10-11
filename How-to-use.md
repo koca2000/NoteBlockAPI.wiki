@@ -1,4 +1,5 @@
 ## Install as dependency
+### Step 1 - Maven
 Add this to your maven pom:
 
     <repositories>
@@ -14,6 +15,19 @@ Add this to your maven pom:
         <version>-SNAPSHOT</version>
     </dependency>
 
+### Step 1 - Gradle
+Add this to your build.gradle:
+
+    repositories {
+      maven {
+        url 'https://jitpack.io'
+      }
+      dependencies {
+        compile group: 'com.github.koca2000', name: 'NoteBlockAPI', version: '-SNAPSHOT'
+      }
+    }
+
+### Step 2
 Now add this line to your plugin.yml: `depend: [NoteBlockAPI]`
 
 If is NoteBlockAPI only optional dependency use: `softdepend: [NoteBlockAPI]` and check if is present in onEnable function:
