@@ -1,7 +1,7 @@
 NoteBlockAPI provides several event you can handle.
 
 ## SongEndEvent
-Fired when song player goes to end of song.
+Fired when SongPlayer goes to end of song.
 
     @EventHandler
     public void onSongEnd(SongEndEvent e){
