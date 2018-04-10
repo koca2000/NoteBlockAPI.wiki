@@ -38,3 +38,6 @@ If is NoteBlockAPI only optional dependency use: `softdepend: [NoteBlockAPI]` an
         NoteBlockAPI = false;
         return;
     }
+
+## Start playing songs
+About types of SongPlayer and how to use them you can read [here](https://github.com/koca2000/NoteBlockAPI/wiki/Playing-songs).
