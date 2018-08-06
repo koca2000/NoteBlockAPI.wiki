@@ -1,1 +1,5 @@
-At this moment there is no way to make `SongPlayer` looping using one line. The only possible way is to handle SongEndEvent and recreate `SongPlayer`.
+Since 1.2.1 you can use:
+
+    sp.setLoop(true) // where sp is your SongPlayer
+
+Before 1.2.1 you had to make new instance of SongPlayer.
