@@ -39,3 +39,14 @@ Fired when `Player` enter/leaves area in which `PositionSongPlayer` or `NoteBloc
         Player p = e.getPlayer();            //Gives you Player
         boolean isInRange = e.isInRange();   //Returns true if player enter SongPlayer area, false if player leaves SongPlayer area
     }
+
+## SongLoopEvent (since 1.2.1)
+Fired when `SongPlayer` finish playing `Song` and is starting the `Song` again.
+
+    @EventHandler
+    public void onSongLoopEvent(SongLoopEvent e){
+        SongPlayer sp = e.getSongPlayer();   //Gives you SongPlayer
+        Song s = sp.getSong();               //Gives you player Song
+        boolean cancelled = e.isCancelled(); //Check if is event cancelled
+        sp.setCancelled(true)                //Cancel event
+    }
