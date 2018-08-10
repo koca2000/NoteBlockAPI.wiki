@@ -1,3 +1,10 @@
+## Prepare songs
+Song have in .nbs format have to be loaded before you can use it. Since 1.2.2 you can add multiple `Song` to `Playlist`, so they will be automatically played one after another.
+
+    Song song = NBSDecoder.parse(new File("path/to/file"));
+    Song song2 = NBSDecoder.parse(new File("path/to/another/file"));
+    Playlist playlist = new Playlist(song, song2,...);
+
 ## SongPlayer types
 There are 3 types of SongPlayer:
 * [RadioSongPlayer](#radiosongplayer)
