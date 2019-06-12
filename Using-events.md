@@ -50,3 +50,12 @@ Fired when `SongPlayer` finish playing `Song` and is starting the `Song` again.
         boolean cancelled = e.isCancelled(); //Check if is event cancelled
         sp.setCancelled(true)                //Cancel event
     }
+
+## SongNextEvent (since 1.2.2)
+Fired when next `Song` from `Playlist` starts.
+
+    @EventHandler
+    public void onSongNext(SongNextEvent e){
+        SongPlayer sp = e.getSongPlayer(); //Gives you SongPlayer
+        Song s = sp.getSong();             //Gives you player Song
+    }
