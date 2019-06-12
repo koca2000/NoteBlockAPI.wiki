@@ -6,10 +6,11 @@ Song have in .nbs format have to be loaded before you can use it. Since 1.2.2 yo
     Playlist playlist = new Playlist(song, song2,...);
 
 ## SongPlayer types
-There are 3 types of SongPlayer:
+There are 4 types of SongPlayer:
 * [RadioSongPlayer](#radiosongplayer)
 * [PositionSongPlayer](#positionsongplayer)
 * [NoteBlockSongPlayer](#noteblocksongplayer)
+* [EntitySongPlayer](#entitysongplayer) (since 1.4)
 
 ### RadioSongPlayer
 Play song for all added players no matter where they are.
@@ -50,3 +51,18 @@ Play song for all added players in specified range from specified point.
     nbsp.addPlayer(Player);
     // Start RadioSongPlayer playback
     nbsp.setPlaying(true);
+
+### EntitySongPlayer
+Play song for all added players in specified range from specified entity.
+
+    Song song; // Preloaded song
+    // Create EntitySongPlayer.
+    EntitySongPlayer esp = new EntitySongPlayer(song);
+    // Set entity which position will be used
+    esp.setEntity(Entity);
+    // Set distance from target location in which will players hear the SongPlayer
+    esp.setDistance(16); // Default: 16
+    // Add player to SongPlayer so he will hear the song.
+    esp.addPlayer(Player);
+    // Start RadioSongPlayer playback
+    esp.setPlaying(true);
