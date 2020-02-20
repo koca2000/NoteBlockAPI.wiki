@@ -7,3 +7,4 @@
   * [Looping](https://github.com/koca2000/NoteBlockAPI/wiki/Looping-Repeat-mode)
   * [Random/Shuffle play](https://github.com/koca2000/NoteBlockAPI/wiki/Random-play)
   * [Fade effect](https://github.com/koca2000/NoteBlockAPI/wiki/Fade-effect)
+* [Deprecated classes and methods](https://github.com/koca2000/NoteBlockAPI/wiki/Deprecated-classes-and-methods)
