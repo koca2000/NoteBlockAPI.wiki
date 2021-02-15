@@ -38,7 +38,7 @@ Play song for all added players in specified range from specified point.
     psp.setPlaying(true);
 
 ### NoteBlockSongPlayer
-Play song for all added players in specified range from specified point.
+Play song for all added players in specified range from specified NoteBlock Block.
 
     Song song; // Preloaded song
     // Create NoteBlockSongPlayer.
