@@ -13,6 +13,7 @@ Add this to your maven pom:
         <groupId>com.github.koca2000</groupId>
         <artifactId>NoteBlockAPI</artifactId>
         <version>-SNAPSHOT</version>
+        <scope>provided</scope>
     </dependency>
 
 ### Step 1 - Gradle
