@@ -12,7 +12,7 @@ Add this to your maven pom:
     <dependency>
         <groupId>com.github.koca2000</groupId>
         <artifactId>NoteBlockAPI</artifactId>
-        <version>-SNAPSHOT</version>
+        <version>1.6.1</version>
         <scope>provided</scope>
     </dependency>
 
@@ -24,7 +24,7 @@ Add this to your build.gradle:
         url 'https://jitpack.io'
       }
       dependencies {
-        compile group: 'com.github.koca2000', name: 'NoteBlockAPI', version: '-SNAPSHOT'
+        compile group: 'com.github.koca2000', name: 'NoteBlockAPI', version: '1.6.1'
       }
     }
 
