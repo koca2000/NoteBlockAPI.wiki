@@ -20,12 +20,12 @@ Add this to your maven pom:
 Add this to your build.gradle:
 
     repositories {
-      maven {
-        url 'https://jitpack.io'
-      }
-      dependencies {
-        compile group: 'com.github.koca2000', name: 'NoteBlockAPI', version: '1.6.1'
-      }
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+
+    dependencies {
+        implementation 'com.github.koca2000:NoteBlockAPI:1.6.1'
     }
 
 ### Step 2
