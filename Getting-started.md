@@ -12,7 +12,7 @@ Add this to your maven pom:
     <dependency>
         <groupId>com.github.koca2000</groupId>
         <artifactId>NoteBlockAPI</artifactId>
-        <version>1.6.1</version>
+        <version>1.6.2</version>
         <scope>provided</scope>
     </dependency>
 
@@ -25,7 +25,7 @@ Add this to your build.gradle:
     }
 
     dependencies {
-        implementation 'com.github.koca2000:NoteBlockAPI:1.6.1'
+        compileOnly 'com.github.koca2000:NoteBlockAPI:1.6.2'
     }
 
 ### Step 2
