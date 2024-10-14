@@ -42,6 +42,10 @@ All deprecated classes in `com.xxmicloxx.NoteBlockAPI` package.
 
 `com.xxmicloxx.NoteBlockAPI.model.Song(float, HashMap<Integer, Layer>, short, short, String, String, String, File, int, CustomInstrument[])`
 
+`com.xxmicloxx.NoteBlockAPI.model.Song(float, HashMap<Integer, Layer>, short, short, String, String, String, File, int, boolean)`
+
+`com.xxmicloxx.NoteBlockAPI.model.Song(float, HashMap<Integer, Layer>, short, short, String, String, String, File, int, CustomInstrument[], boolean)`
+
 `com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.isPost1_12()`
 
 `com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.get1_12Instruments()`
@@ -50,6 +54,6 @@ All deprecated classes in `com.xxmicloxx.NoteBlockAPI` package.
 
 `com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.playSound(Player, Location, String, SoundCategory, float, float, boolean)`
 
-`com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.playSound(Player, Location, Sound, SoundCategory, float, float)
+`com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.playSound(Player, Location, Sound, SoundCategory, float, float)`
 
 `com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.playSound(Player, Location, Sound, SoundCategory, float, float, boolean)`
