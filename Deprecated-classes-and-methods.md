@@ -57,3 +57,9 @@ All deprecated classes in `com.xxmicloxx.NoteBlockAPI` package.
 `com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.playSound(Player, Location, Sound, SoundCategory, float, float)`
 
 `com.xxmicloxx.NoteBlockAPI.utils.CompatibilityUtils.playSound(Player, Location, Sound, SoundCategory, float, float, boolean)`
+
+`com.xxmicloxx.NoteBlockAPI.model.playmode.ChannelMode.play(Player, Location, Song, Layer, Note, SoundCategory, float, float)`
+
+`com.xxmicloxx.NoteBlockAPI.utils.NoteUtils.getPitch(Note)`
+
+`com.xxmicloxx.NoteBlockAPI.utils.NoteUtils.getPitch(byte, short)`
